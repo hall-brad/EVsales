@@ -185,7 +185,7 @@ const evData = {
       ]
     },
     "rank": 63,
-    "global_share": 0.02869134724718548
+    "global_share": 0.028686803202323235
   },
   "Australia": {
     "years": [
@@ -352,7 +352,7 @@ const evData = {
       ]
     },
     "rank": 11,
-    "global_share": 1.1628416181718564
+    "global_share": 1.1626574509929806
   },
   "Austria": {
     "years": [
@@ -561,7 +561,7 @@ const evData = {
       ]
     },
     "rank": 32,
-    "global_share": 0.39130775415705404
+    "global_share": 0.39124578007216654
   },
   "Belgium": {
     "years": [
@@ -875,7 +875,7 @@ const evData = {
       ]
     },
     "rank": 25,
-    "global_share": 0.6038812934471907
+    "global_share": 0.603785652637254
   },
   "Belgium including used": {
     "years": [
@@ -1189,7 +1189,7 @@ const evData = {
       ]
     },
     "rank": 18,
-    "global_share": 0.8348878021081826
+    "global_share": 0.8347555752177882
   },
   "Brazil": {
     "years": [
@@ -1419,7 +1419,7 @@ const evData = {
       ]
     },
     "rank": 10,
-    "global_share": 1.179067823603947
+    "global_share": 1.1788810865699582
   },
   "Bulgaria": {
     "years": [
@@ -1544,7 +1544,7 @@ const evData = {
       ]
     },
     "rank": 64,
-    "global_share": 0.023212013876012065
+    "global_share": 0.023208337630644886
   },
   "California": {
     "years": [
@@ -1963,7 +1963,7 @@ const evData = {
       ]
     },
     "rank": 20,
-    "global_share": 0.7955042394886455
+    "global_share": 0.7953782500423778
   },
   "California CNCDA": {
     "years": [
@@ -2256,7 +2256,7 @@ const evData = {
       ]
     },
     "rank": 48,
-    "global_share": 0.11116829544085896
+    "global_share": 0.111150688957713
   },
   "Canada": {
     "years": [
@@ -2486,7 +2486,7 @@ const evData = {
       ]
     },
     "rank": 26,
-    "global_share": 0.5760439570156366
+    "global_share": 0.5759527249950294
   },
   "Chile": {
     "years": [
@@ -2509,7 +2509,7 @@ const evData = {
       2095.0,
       5654.0,
       8752.0,
-      16502.0
+      18722.0
     ],
     "total_sales": [
       417038.0,
@@ -2520,7 +2520,7 @@ const evData = {
       313865.0,
       302366.0,
       310598.0,
-      264868.0
+      291662.0
     ],
     "ev_percentage": [
       0.05,
@@ -2531,7 +2531,7 @@ const evData = {
       0.67,
       1.87,
       2.82,
-      6.23
+      6.42
     ],
     "yoy_growth": [
       null,
@@ -2542,7 +2542,7 @@ const evData = {
       18.43,
       169.88,
       54.79,
-      88.55
+      113.92
     ],
     "months_available": [
       12,
@@ -2553,7 +2553,7 @@ const evData = {
       12,
       12,
       12,
-      10
+      11
     ],
     "is_complete": [
       "Yes",
@@ -2690,12 +2690,12 @@ const evData = {
         1289,
         2135,
         1665,
-        null,
+        2220,
         null
       ]
     },
-    "rank": 55,
-    "global_share": 0.05637154569270804
+    "rank": 54,
+    "global_share": 0.0639450326888791
   },
   "China": {
     "years": [
@@ -3030,7 +3030,7 @@ const evData = {
       ]
     },
     "rank": 1,
-    "global_share": 34.54623699709545
+    "global_share": 34.54076567330629
   },
   "Colombia": {
     "years": [
@@ -3218,7 +3218,7 @@ const evData = {
       ]
     },
     "rank": 41,
-    "global_share": 0.16622808053283636
+    "global_share": 0.16620175385501262
   },
   "Croatia": {
     "years": [
@@ -3343,7 +3343,7 @@ const evData = {
       ]
     },
     "rank": 62,
-    "global_share": 0.028821156890642206
+    "global_share": 0.028816592286939054
   },
   "Cyprus": {
     "years": [
@@ -3468,7 +3468,7 @@ const evData = {
       ]
     },
     "rank": 70,
-    "global_share": 0.007388901547286842
+    "global_share": 0.007387731316421617
   },
   "Czechia": {
     "years": [
@@ -4013,7 +4013,7 @@ const evData = {
       ]
     },
     "rank": 50,
-    "global_share": 0.09882613118955541
+    "global_share": 0.09881047941936079
   },
   "Denmark": {
     "years": [
@@ -4600,7 +4600,7 @@ const evData = {
       ]
     },
     "rank": 27,
-    "global_share": 0.5503382315645398
+    "global_share": 0.5502510707354545
   },
   "EFTA": {
     "years": [
@@ -4725,7 +4725,7 @@ const evData = {
       ]
     },
     "rank": 19,
-    "global_share": 0.8317723706652211
+    "global_share": 0.8316406371870085
   },
   "EU + EFTA + UK": {
     "years": [
@@ -4850,7 +4850,7 @@ const evData = {
       ]
     },
     "rank": 2,
-    "global_share": 15.979836976939726
+    "global_share": 15.977306140883513
   },
   "EUROPEAN UNION": {
     "years": [
@@ -4975,7 +4975,7 @@ const evData = {
       ]
     },
     "rank": 3,
-    "global_share": 12.242005870079016
+    "global_share": 12.240067019895431
   },
   "Ecuador": {
     "years": [
@@ -5121,7 +5121,7 @@ const evData = {
       ]
     },
     "rank": 58,
-    "global_share": 0.04684420107163406
+    "global_share": 0.046836782035177826
   },
   "Estonia": {
     "years": [
@@ -5246,7 +5246,7 @@ const evData = {
       ]
     },
     "rank": 69,
-    "global_share": 0.010695631412184515
+    "global_share": 0.010693937471898327
   },
   "Finland": {
     "years": [
@@ -5812,7 +5812,7 @@ const evData = {
       ]
     },
     "rank": 42,
-    "global_share": 0.15102668807540387
+    "global_share": 0.15100276894605458
   },
   "Finland including used": {
     "years": [
@@ -6378,7 +6378,7 @@ const evData = {
       ]
     },
     "rank": 37,
-    "global_share": 0.23473682788874836
+    "global_share": 0.23469965101212564
   },
   "France": {
     "years": [
@@ -6734,7 +6734,7 @@ const evData = {
       ]
     },
     "rank": 7,
-    "global_share": 2.1088908836412323
+    "global_share": 2.1085568841708593
   },
   "Germany": {
     "years": [
@@ -7132,7 +7132,7 @@ const evData = {
       ]
     },
     "rank": 4,
-    "global_share": 3.7753426777764556
+    "global_share": 3.7747447509398255
   },
   "Greece": {
     "years": [
@@ -7299,7 +7299,7 @@ const evData = {
       ]
     },
     "rank": 52,
-    "global_share": 0.075549212491815
+    "global_share": 0.07553724724640798
   },
   "Hong Kong": {
     "years": [
@@ -7550,7 +7550,7 @@ const evData = {
       ]
     },
     "rank": 45,
-    "global_share": 0.12148816210250082
+    "global_share": 0.1214689211915018
   },
   "Hong Kong including used": {
     "years": [
@@ -7801,7 +7801,7 @@ const evData = {
       ]
     },
     "rank": 44,
-    "global_share": 0.1217716936921563
+    "global_share": 0.12175240787632056
   },
   "Hungary": {
     "years": [
@@ -7926,7 +7926,7 @@ const evData = {
       ]
     },
     "rank": 51,
-    "global_share": 0.08594764814134857
+    "global_share": 0.08593403602458062
   },
   "Iceland": {
     "years": [
@@ -8303,7 +8303,7 @@ const evData = {
       ]
     },
     "rank": 65,
-    "global_share": 0.02003509365457112
+    "global_share": 0.020031920559783995
   },
   "India": {
     "years": [
@@ -8869,7 +8869,7 @@ const evData = {
       ]
     },
     "rank": 13,
-    "global_share": 1.0767436641275578
+    "global_share": 1.0765731328704236
   },
   "Indonesia": {
     "years": [
@@ -9246,7 +9246,7 @@ const evData = {
       ]
     },
     "rank": 31,
-    "global_share": 0.5006416343801066
+    "global_share": 0.5005623443409554
   },
   "Ireland": {
     "years": [
@@ -9686,7 +9686,7 @@ const evData = {
       ]
     },
     "rank": 40,
-    "global_share": 0.18802585250381987
+    "global_share": 0.1879960735637904
   },
   "Israel": {
     "years": [
@@ -9895,7 +9895,7 @@ const evData = {
       ]
     },
     "rank": 33,
-    "global_share": 0.36166333084343627
+    "global_share": 0.361606051748585
   },
   "Italy": {
     "years": [
@@ -10251,7 +10251,7 @@ const evData = {
       ]
     },
     "rank": 17,
-    "global_share": 0.8762697500248875
+    "global_share": 0.8761309691924214
   },
   "Japan": {
     "years": [
@@ -10460,7 +10460,7 @@ const evData = {
       ]
     },
     "rank": 29,
-    "global_share": 0.5215956436686214
+    "global_share": 0.5215130349997303
   },
   "Latvia": {
     "years": [
@@ -10585,7 +10585,7 @@ const evData = {
       ]
     },
     "rank": 66,
-    "global_share": 0.019327972702056846
+    "global_share": 0.01932491159885044
   },
   "Lithuania": {
     "years": [
@@ -10710,7 +10710,7 @@ const evData = {
       ]
     },
     "rank": 61,
-    "global_share": 0.03488463365737089
+    "global_share": 0.0348791087393886
   },
   "Luxembourg": {
     "years": [
@@ -11086,8 +11086,8 @@ const evData = {
         null
       ]
     },
-    "rank": 54,
-    "global_share": 0.06096953990567525
+    "rank": 56,
+    "global_share": 0.060959883742715215
   },
   "Malaysia": {
     "years": [
@@ -11674,7 +11674,7 @@ const evData = {
       ]
     },
     "rank": 39,
-    "global_share": 0.2070122208809906
+    "global_share": 0.20697943493996762
   },
   "Malta": {
     "years": [
@@ -11799,7 +11799,7 @@ const evData = {
       ]
     },
     "rank": 68,
-    "global_share": 0.010777616450157183
+    "global_share": 0.010775909525339899
   },
   "Mexico": {
     "years": [
@@ -12281,7 +12281,7 @@ const evData = {
       ]
     },
     "rank": 38,
-    "global_share": 0.21915967067394115
+    "global_share": 0.2191249608582271
   },
   "Nepal": {
     "years": [
@@ -12300,7 +12300,7 @@ const evData = {
       11411.0,
       17859.0,
       17674.0,
-      16296.0
+      18713.0
     ],
     "total_sales": [
       6894.0,
@@ -12309,7 +12309,7 @@ const evData = {
       15470.0,
       21823.98,
       23171.249999,
-      20964.0
+      24005.0
     ],
     "ev_percentage": [
       1.51,
@@ -12318,7 +12318,7 @@ const evData = {
       73.76,
       81.83,
       76.28,
-      77.73
+      77.95
     ],
     "yoy_growth": [
       null,
@@ -12327,7 +12327,7 @@ const evData = {
       198.48,
       56.51,
       -1.04,
-      -7.8
+      5.88
     ],
     "months_available": [
       6,
@@ -12336,7 +12336,7 @@ const evData = {
       12,
       12,
       12,
-      11
+      12
     ],
     "is_complete": [
       "No",
@@ -12345,7 +12345,7 @@ const evData = {
       "Yes",
       "Yes",
       "Yes",
-      "No"
+      "Yes"
     ],
     "monthly_ev_sales": {
       "2020": [
@@ -12444,11 +12444,11 @@ const evData = {
         2153,
         3805,
         2427,
-        null
+        2417
       ]
     },
-    "rank": 56,
-    "global_share": 0.05566784078344262
+    "rank": 55,
+    "global_share": 0.06391429316883852
   },
   "Nepal Comtrade": {
     "years": [
@@ -12845,7 +12845,7 @@ const evData = {
       ]
     },
     "rank": 22,
-    "global_share": 0.7388049804556542
+    "global_share": 0.7386879708587636
   },
   "Netherlands including used": {
     "years": [
@@ -13054,7 +13054,7 @@ const evData = {
       ]
     },
     "rank": 12,
-    "global_share": 1.1548138944010722
+    "global_share": 1.1546309986277057
   },
   "New Zealand": {
     "years": [
@@ -13305,7 +13305,7 @@ const evData = {
       ]
     },
     "rank": 46,
-    "global_share": 0.11458433869655227
+    "global_share": 0.11456619119127613
   },
   "Norway": {
     "years": [
@@ -14732,7 +14732,7 @@ const evData = {
       ]
     },
     "rank": 30,
-    "global_share": 0.5098547030222853
+    "global_share": 0.5097739538464519
   },
   "Peru": {
     "years": [
@@ -14920,7 +14920,7 @@ const evData = {
       ]
     },
     "rank": 67,
-    "global_share": 0.011177293510273948
+    "global_share": 0.011175523285867558
   },
   "Poland": {
     "years": [
@@ -15129,7 +15129,7 @@ const evData = {
       ]
     },
     "rank": 35,
-    "global_share": 0.28251019272407263
+    "global_share": 0.28246544965297465
   },
   "Portugal": {
     "years": [
@@ -15317,7 +15317,7 @@ const evData = {
       ]
     },
     "rank": 34,
-    "global_share": 0.35273037774766414
+    "global_share": 0.35267451342568046
   },
   "Romania": {
     "years": [
@@ -15442,7 +15442,7 @@ const evData = {
       ]
     },
     "rank": 59,
-    "global_share": 0.039158103761696296
+    "global_share": 0.03915190202503051
   },
   "Singapore": {
     "years": [
@@ -16239,7 +16239,7 @@ const evData = {
       ]
     },
     "rank": 47,
-    "global_share": 0.11292072563435684
+    "global_share": 0.11290284160685758
   },
   "Slovakia": {
     "years": [
@@ -16364,7 +16364,7 @@ const evData = {
       ]
     },
     "rank": 60,
-    "global_share": 0.035086180209053706
+    "global_share": 0.0350806233707658
   },
   "Slovenia": {
     "years": [
@@ -16489,7 +16489,7 @@ const evData = {
       ]
     },
     "rank": 57,
-    "global_share": 0.05222446918859049
+    "global_share": 0.05221619804228094
   },
   "South Korea": {
     "years": [
@@ -16719,7 +16719,7 @@ const evData = {
       ]
     },
     "rank": 9,
-    "global_share": 1.2830316838397897
+    "global_share": 1.282828481338324
   },
   "Spain": {
     "years": [
@@ -17012,7 +17012,7 @@ const evData = {
       ]
     },
     "rank": 15,
-    "global_share": 0.9796392187354284
+    "global_share": 0.9794840665733359
   },
   "Spain ANFAC": {
     "years": [
@@ -17179,7 +17179,7 @@ const evData = {
       ]
     },
     "rank": 16,
-    "global_share": 0.9610559434616233
+    "global_share": 0.960903734459913
   },
   "Spain including used": {
     "years": [
@@ -17472,7 +17472,7 @@ const evData = {
       ]
     },
     "rank": 14,
-    "global_share": 1.02721103701907
+    "global_share": 1.0270483505828076
   },
   "Sweden": {
     "years": [
@@ -17933,7 +17933,7 @@ const evData = {
       ]
     },
     "rank": 24,
-    "global_share": 0.6104640087877463
+    "global_share": 0.610367325428167
   },
   "Switzerland": {
     "years": [
@@ -18415,7 +18415,7 @@ const evData = {
       ]
     },
     "rank": 36,
-    "global_share": 0.25924010611283
+    "global_share": 0.2591990484844753
   },
   "Taiwan": {
     "years": [
@@ -18750,7 +18750,7 @@ const evData = {
       ]
     },
     "rank": 43,
-    "global_share": 0.12719637037134793
+    "global_share": 0.1271762254123712
   },
   "Thailand": {
     "years": [
@@ -18959,7 +18959,7 @@ const evData = {
       ]
     },
     "rank": 21,
-    "global_share": 0.7752505190695632
+    "global_share": 0.7751277373434985
   },
   "Turkey": {
     "years": [
@@ -19147,7 +19147,7 @@ const evData = {
       ]
     },
     "rank": 28,
-    "global_share": 0.5256983116105037
+    "global_share": 0.5256150531740356
   },
   "USA": {
     "years": [
@@ -19524,7 +19524,7 @@ const evData = {
       ]
     },
     "rank": 5,
-    "global_share": 3.6906213891614477
+    "global_share": 3.6900368802146413
   },
   "Ukraine": {
     "years": [
@@ -19838,7 +19838,7 @@ const evData = {
       ]
     },
     "rank": 53,
-    "global_share": 0.07425453210049658
+    "global_share": 0.0742427719024765
   },
   "United Kingdom": {
     "years": [
@@ -20404,7 +20404,7 @@ const evData = {
       ]
     },
     "rank": 8,
-    "global_share": 1.4760347113572003
+    "global_share": 1.4758009416464632
   },
   "United Kingdom SMMT": {
     "years": [
@@ -20613,7 +20613,7 @@ const evData = {
       ]
     },
     "rank": 6,
-    "global_share": 2.9060245757630003
+    "global_share": 2.9055643287788038
   },
   "Uruguay": {
     "years": [
@@ -20717,7 +20717,7 @@ const evData = {
       ]
     },
     "rank": 49,
-    "global_share": 0.10244372099009946
+    "global_share": 0.10242749627747011
   },
   "Vietnam": {
     "years": [
@@ -20821,6 +20821,6 @@ const evData = {
       ]
     },
     "rank": 23,
-    "global_share": 0.6984681149649093
+    "global_share": 0.6983574937932403
   }
 };
